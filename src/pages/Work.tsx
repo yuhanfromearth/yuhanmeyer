@@ -14,11 +14,20 @@ interface Experience {
 const Work = () => {
   const experiences: Experience[] = [
     {
+      title: "Working Holiday - South Korea",
+      subtitle: "Personal Development",
+      company: "Seoul",
+      companyUrl:"",
+      date: "October 2026 - September 2027",
+      description: "Trying to get out of my comfort zone, adapting to life in a new environment.",
+      techstack: ["social skills", "human decency"]
+  },
+    {
       title: "Junior Backend Developer",
       subtitle: "Fulltime",
       company: "dotSource",
       companyUrl: "https://www.dotsource.de/",
-      date: "April 2025 - Now",
+      date: "April 2025 - September 2026",
       description:
         "Building scalable backend APIs in a 30+ Microservice system for a leading healthcare provider in Germany (B2B software solution)",
       techstack: [
@@ -62,12 +71,12 @@ const Work = () => {
   ];
   return (
     <div className="w-screen min-h-svh flex flex-col font-mono pt-[18vh] pb-32">
-      <div className="mx-auto w-full max-w-200 px-[clamp(1.5rem,8vw,5rem)] text-[clamp(1rem,1.4vw,1.15rem)] text-gray-500">
+      <div className="mx-auto w-full max-w-220 px-[clamp(1.5rem,8vw,5rem)] text-[clamp(1rem,1.4vw,1.15rem)] text-gray-500">
         <h2 className="text-[clamp(1.6rem,5vw,2.25rem)] font-bold text-black">
           work.
         </h2>
         <p className="mt-[clamp(0.5rem,1vw,0.75rem)]">
-          where I earned my bread...
+          how I spend my life...
         </p>
         <div className="mt-12 space-y-8">
           {experiences.map((experiences) => (
